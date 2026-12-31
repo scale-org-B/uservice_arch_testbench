@@ -1,0 +1,13 @@
+#!/bin/bash
+
+# Usage:
+# $1 - the number of different origins that the message can have.
+# $2 - the total number of messages that must be generated.
+# $3 - the identifier of the queue that it should produce to.
+# $4 - the host in which the queue is running.
+# $5 - the port of the host in which the queue is exposed.
+
+# -no_broker
+
+mvn clean compile exec:java \
+    -Dexec.args="" 

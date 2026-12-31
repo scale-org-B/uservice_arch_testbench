@@ -1,0 +1,4 @@
+#!/bin/bash
+
+sudo docker exec -it redis-db redis-cli FLUSHALL
+sudo docker exec -it results redis-cli FLUSHALL 

@@ -1,0 +1,63 @@
+[
+  {
+    "run": 0,
+    "algorithm": 1,
+    "avg_time_total": 46638.0,
+    "avg_time_broker_queue": 6498.0,
+    "avg_time_worker_queue": 36690.0,
+    "avg_time_olt_queue": 398.0,
+    "start_instant": 1648986364506.0,
+    "end_instant": 1648986492176.0,
+    "avg_time_total_2": 2553.0,
+    "olts": 5,
+    "workers": 2,
+    "requests": 50,
+    "timedout": 0.02
+  },
+  {
+    "run": 1,
+    "algorithm": 2,
+    "avg_time_total": 17985.0,
+    "avg_time_broker_queue": 3.0,
+    "avg_time_worker_queue": 14807.0,
+    "avg_time_olt_queue": 124.0,
+    "start_instant": 1649168579590.0,
+    "end_instant": 1649168673297.0,
+    "avg_time_total_2": 1874.0,
+    "olts": 5,
+    "workers": 2,
+    "requests": 50,
+    "timedout": 0.02,
+    "status": "completed"
+  },
+  {
+    "run": 2,
+    "algorithm": 3,
+    "avg_time_total": 25958.0,
+    "avg_time_broker_queue": 22216.0,
+    "avg_time_worker_queue": 0.0,
+    "avg_time_olt_queue": 197.0,
+    "start_instant": 1648986595821.0,
+    "end_instant": 1648986695433.0,
+    "avg_time_total_2": 1992.0,
+    "olts": 5,
+    "workers": 2,
+    "requests": 50,
+    "timedout": 0.02
+  },
+  {
+    "run": 3,
+    "algorithm": 4,
+    "avg_time_total": 26176.0,
+    "avg_time_broker_queue": 22295.0,
+    "avg_time_worker_queue": 0.0,
+    "avg_time_olt_queue": 835.0,
+    "start_instant": 1648986695442.0,
+    "end_instant": 1648986793045.0,
+    "avg_time_total_2": 1952.0,
+    "olts": 5,
+    "workers": 2,
+    "requests": 50,
+    "timedout": 0.04
+  }
+]
